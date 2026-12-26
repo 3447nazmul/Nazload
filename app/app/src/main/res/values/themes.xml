@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.NazLoad" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- windowLightNavigationBar lives in values-v27 (API 27+) -->
+    </style>
+    <!-- Share entry: transparent so only the quality sheet shows -->
+    <style name="Theme.NazLoad.Share" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
